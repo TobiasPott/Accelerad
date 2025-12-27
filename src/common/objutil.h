@@ -14,7 +14,7 @@
 #define DUP_CHECK_REVERSE       1       /* eliminate flipped duplicates */
 #endif
 #ifndef POPEN_SUPPORT
-#define POPEN_SUPPORT		1       /* support "!command" i/o */
+#define POPEN_SUPPORT		0       /* support "!command" i/o */
 #endif
 					/* face flags */
 #define FACE_SELECTED		01
